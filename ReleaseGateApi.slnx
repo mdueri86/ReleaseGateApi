@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ReleaseGateApi.Api/ReleaseGateApi.Api.csproj" />
+    <Project Path="src/ReleaseGateApi.Data/ReleaseGateApi.Data.csproj" />
+    <Project Path="src/ReleaseGateApi.Domain/ReleaseGateApi.Domain.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ReleaseGateApi.Tests/ReleaseGateApi.Tests.csproj" />
+  </Folder>
+</Solution>
